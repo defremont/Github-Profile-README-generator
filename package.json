@@ -1,0 +1,59 @@
+{
+  "name": "ai-github-profile-readme-generator",
+  "version": "1.0.0",
+  "description": "🚀 AI-powered GitHub Profile README generator using Claude Sonnet 4. Create stunning, personalized GitHub profile READMEs (not project READMEs) that showcase your skills and tell your developer story. Features multiple styles, real-time preview, and intelligent analysis of your repositories.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd backend && npm run dev",
+    "dev:frontend": "cd frontend && npm run dev",
+    "build": "cd frontend && npm run build",
+    "build:backend": "cd backend && npm run build",
+    "build:frontend": "cd frontend && npm run build",
+    "start": "npm run start:backend",
+    "start:backend": "cd backend && npm start",
+    "test": "npm run test:backend && npm run test:frontend",
+    "test:backend": "cd backend && npm test",
+    "test:frontend": "cd frontend && npm test",
+    "lint": "npm run lint:backend && npm run lint:frontend",
+    "lint:backend": "cd backend && npm run lint",
+    "lint:frontend": "cd frontend && npm run lint",
+    "vercel-build": "cd frontend && npm install && npm run build"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "@anthropic-ai/sdk": "^0.20.0"
+  },
+  "keywords": [
+    "github",
+    "github-profile",
+    "readme",
+    "readme-generator",
+    "ai",
+    "claude",
+    "claude-sonnet",
+    "profile",
+    "generator",
+    "anthropic",
+    "developer-tools",
+    "portfolio",
+    "personal-brand",
+    "open-source"
+  ],
+  "author": "Open Source Community",
+  "homepage": "https://ai-github-profile-readme-generator.vercel.app",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/defremont/AI-GitHub-Profile-README-Generator.git"
+  },
+  "bugs": {
+    "url": "https://github.com/defremont/AI-GitHub-Profile-README-Generator/issues"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

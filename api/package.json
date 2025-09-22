@@ -1,0 +1,13 @@
+{
+  "name": "github-profile-readme-generator-api",
+  "version": "1.0.0",
+  "description": "API functions for GitHub Profile README Generator",
+  "main": "index.js",
+  "dependencies": {
+    "axios": "^1.6.0",
+    "@anthropic-ai/sdk": "^0.20.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
